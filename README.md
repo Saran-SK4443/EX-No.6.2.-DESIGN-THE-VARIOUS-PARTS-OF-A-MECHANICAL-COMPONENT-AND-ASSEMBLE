@@ -1,5 +1,5 @@
 # EX No.6.2.DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
-## DATE:
+## DATE:01/12/26
 
 ## AIM: 
 To Design the various parts of a mechanical component and assemble it using a bottom-up approach then convert it into the orthographic view
@@ -24,30 +24,28 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+1. Open Autodesk Fusion 360, create a new design and set the units to millimetres (mm).
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+2. Create the rectangular seat using a sketch with an overall width of 35 mm and the required length. Extrude it to form the seat with suitable thickness.
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+3. Create four supporting legs using rectangular profiles of 6 mm × 6 mm and extrude them to a height of 70 mm.
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+4. Position the four legs at the corners of the seat and ensure that they are properly aligned.
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+5. Create the two vertical backrest supports with a width of 6 mm and an overall backrest height of 102 mm.
 
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
+6. Sketch the inclined backrest profile using an angle of 80.87° and maintain the specified horizontal dimension of 56 mm.
 
-## INPUT: 
-![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
+7. Create the horizontal connecting supports between the two backrest members to form the ladder-style backrest.
 
-## OUTPUT:
+8. Maintain the required spacing of 26 mm between the backrest members and an overall width of 35 mm.
+
+9. Apply a corner fillet of R2 mm and the required edge fillets of R3 mm. Check the alignment and dimensions of all components.
+
+10. Assemble the seat, legs and backrest, save the completed model and generate the front, top, side and isometric views using the Drawing workspace.
+
+<img width="847" height="628" alt="6 2 sketch" src="https://github.com/user-attachments/assets/24df5dcb-27e9-4977-a849-9d687bacd39e" />
+<img width="1017" height="722" alt="6 2 a3" src="https://github.com/user-attachments/assets/36a743fa-727d-41e6-97fe-fc47107aeb3c" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
